@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mullangi Rovan — AI Full Stack Engineer</title>
+  <meta name="description" content="Portfolio of Mullangi Rovan — AI Full Stack Engineer specializing in Java, Spring Boot, React, GenAI and distributed systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈</text></svg>" />
+</head>
+<body>
+
+  <!-- ═══════════ PRELOADER ═══════════ -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__jet">✈</div>
+    <div class="preloader__bar"><span id="preloaderBar"></span></div>
+    <div class="preloader__pct" id="preloaderPct">0%</div>
+  </div>
+
+  <!-- ═══════════ CUSTOM CURSOR ═══════════ -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- scroll progress -->
+  <div class="progress" id="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <!-- back to top -->
+  <button class="to-top" id="toTop" aria-label="Back to top">✈</button>
+
+  <!-- ═══════════ HUD FRAME ═══════════ -->
+  <div class="hud-frame" aria-hidden="true">
+    <span class="hud-corner hud-corner--tl"></span>
+    <span class="hud-corner hud-corner--tr"></span>
+    <span class="hud-corner hud-corner--bl"></span>
+    <span class="hud-corner hud-corner--br"></span>
+  </div>
+
+  <!-- ═══════════ NAV ═══════════ -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__logo">
+      <span class="nav__callsign">AI.FSE.01</span>
+      <span class="nav__name">ROVAN MULLANGI</span>
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#skills">Weapons</a>
+      <a href="#projects">Missions</a>
+      <a href="#experience">Logbook</a>
+      <a href="#achievements">Badges</a>
+      <a href="#contact" class="nav__cta">Contact</a>
+    </nav>
+    <button class="nav__burger" id="navBurger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main id="top">
+
+    <!-- ═══════════ HERO ═══════════ -->
+    <section class="hero" id="hero">
+      <canvas id="starfield" class="hero__canvas"></canvas>
+      <div class="hero__nebula hero__nebula--a" aria-hidden="true"></div>
+      <div class="hero__nebula hero__nebula--b" aria-hidden="true"></div>
+      <div class="hero__runway" aria-hidden="true"></div>
+      <div class="hero__scanlines" aria-hidden="true"></div>
+
+      <div class="hero__hud hero__hud--left" aria-hidden="true">
+        <div class="hud-readout"><label>ALT</label><span id="hudAlt">0</span> FT</div>
+        <div class="hud-readout"><label>SPD</label><span id="hudSpd">0</span> KT</div>
+        <div class="hud-readout"><label>HDG</label><span id="hudHdg">090</span>°</div>
+      </div>
+      <div class="hero__hud hero__hud--right" aria-hidden="true">
+        <div class="hud-readout"><label>FUEL</label><span id="hudFuel">100</span>%</div>
+        <div class="hud-readout"><label>MODE</label><span>GENAI</span></div>
+      </div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow reveal">// INCOMING TRANSMISSION — FULL STACK ENGINEER</p>
+        <h1 class="hero__title">
+          <span class="hero__title-line">MULLANGI</span>
+          <span class="hero__title-line hero__title-line--accent"><span class="grad-text"></span>ROVAN</span></span>
+        </h1>
+        <p class="hero__role">AI FULL STACK ENGINEER · SPRING BOOT · GENAI</p>
+        <p class="hero__sub">
+          AI Full Stack Engineer building <span class="hl">Java · Spring Boot</span> backends,
+          <span class="hl">React</span> frontends and <span class="hl">GenAI</span> systems that ship.
+        </p>
+        <div class="hero__cta">
+          <a href="#projects" class="btn btn--primary">View Missions</a>
+          <a href="Rovan_Resume.pdf" download class="btn btn--solid">⬇ Resume</a>
+          <a href="#contact" class="btn btn--ghost">Open Channel</a>
+        </div>
+      </div>
+
+      <a href="#about" class="hero__scroll" aria-label="Scroll down">
+        <span>SCROLL</span><i></i>
+      </a>
+      <div class="hero__radar" aria-hidden="true"><span></span></div>
+    </section>
+
+    <!-- ═══════════ TECH MARQUEE ═══════════ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Java</span><i>✈</i><span>Spring Boot</span><i>✈</i><span>React</span><i>✈</i>
+        <span>TypeScript</span><i>✈</i><span>LangChain</span><i>✈</i><span>Kafka</span><i>✈</i>
+        <span>PostgreSQL</span><i>✈</i><span>Redis</span><i>✈</i><span>Docker</span><i>✈</i>
+        <span>AWS</span><i>✈</i><span>RAG</span><i>✈</i><span>FastAPI</span><i>✈</i>
+        <span>Java</span><i>✈</i><span>Spring Boot</span><i>✈</i><span>React</span><i>✈</i>
+        <span>TypeScript</span><i>✈</i><span>LangChain</span><i>✈</i><span>Kafka</span><i>✈</i>
+        <span>PostgreSQL</span><i>✈</i><span>Redis</span><i>✈</i><span>Docker</span><i>✈</i>
+        <span>AWS</span><i>✈</i><span>RAG</span><i>✈</i><span>FastAPI</span><i>✈</i>
+      </div>
+    </div>
+
+    <!-- ═══════════ ABOUT ═══════════ -->
+    <section class="section about" id="about">
+      <div class="section__head">
+        <span class="section__tag">01 // MISSION BRIEF</span>
+        <h2 class="section__title">About the Pilot</h2>
+      </div>
+      <div class="pilot-card reveal">
+        <div class="pilot-card__id">
+          <div class="pilot-card__avatar" aria-hidden="true">
+            <img class="avatar-img" src="avatar.png" alt="Mullangi Rovan" />
+            <svg class="avatar-helmet" viewBox="0 0 120 120">
+              <defs>
+                <linearGradient id="visorSheen" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="rgba(190,240,255,.5)"/>
+                  <stop offset="50%" stop-color="rgba(190,240,255,.08)"/>
+                  <stop offset="100%" stop-color="rgba(190,240,255,0)"/>
+                </linearGradient>
+                <linearGradient id="glareGrad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="rgba(190,240,255,0)"/>
+                  <stop offset="50%" stop-color="rgba(220,245,255,.9)"/>
+                  <stop offset="100%" stop-color="rgba(190,240,255,0)"/>
+                </linearGradient>
+              </defs>
+              <!-- helmet rim -->
+              <circle cx="60" cy="60" r="57" fill="none" stroke="rgba(140,200,255,.5)" stroke-width="2.5"/>
+              <circle cx="60" cy="60" r="57" fill="none" stroke="rgba(79,216,255,.15)" stroke-width="6"/>
+              <!-- visor band -->
+              <path d="M8 44 A56 56 0 0 1 112 44 L112 52 A56 56 0 0 0 8 52 Z" fill="rgba(10,25,45,.15)"/>
+              <path d="M8 44 A56 56 0 0 1 112 44" fill="none" stroke="rgba(190,240,255,.6)" stroke-width="2"/>
+              <!-- visor sheen -->
+              <path d="M14 50 A54 54 0 0 1 106 50 L100 55 A48 48 0 0 0 20 55 Z" fill="url(#visorSheen)"/>
+              <!-- sweeping glare -->
+              <g class="avatar-glare"><rect x="-30" y="6" width="34" height="108" rx="14" fill="url(#glareGrad)" transform="rotate(18 60 60)"/></g>
+              <!-- screws -->
+              <circle cx="60" cy="6" r="2.4" fill="rgba(160,210,255,.7)"/>
+              <circle cx="16" cy="30" r="2" fill="rgba(160,210,255,.5)"/>
+              <circle cx="104" cy="30" r="2" fill="rgba(160,210,255,.5)"/>
+              <!-- chin strap hint -->
+              <path d="M30 108 Q60 122 90 108" fill="none" stroke="rgba(10,20,35,.55)" stroke-width="5" stroke-linecap="round"/>
+            </svg>
+            <span class="avatar-lamp"></span>
+          </div>
+          <div class="pilot-card__idtext">
+            <span class="pilot-card__callsign">CALLSIGN · AI.FSE.01</span>
+            <h3>MULLANGI ROVAN</h3>
+            <p>AI FULL STACK ENGINEER</p>
+          </div>
+          <div class="pilot-card__chip" aria-hidden="true"><i></i></div>
+        </div>
+        <div class="pilot-card__body">
+          <p class="pilot-card__bio">
+            B.Tech CSE @ IIITDM Kurnool (2027) — building AI-powered full-stack systems:
+            Spring Boot microservices, React frontends and GenAI/RAG pipelines that ship.
+          </p>
+          <div class="pilot-card__fields">
+            <div class="field-row"><label>ROLE</label><span>AI Full Stack Engineer</span></div>
+            <div class="field-row"><label>EMAIL</label><span>5397rovan2k15@gmail.com</span></div>
+            <div class="field-row"><label>PHONE</label><span>+91 70133 95550</span></div>
+            <div class="field-row"><label>BASE</label><span>Eluru, Andhra Pradesh, India</span></div>
+            <div class="field-row field-row--full"><label>TRAINING</label><span>B.Tech CSE · IIITDM Kurnool · 2023–2027</span></div>
+          </div>
+          <div class="pilot-card__stats">
+            <div class="stat"><span class="stat__num" data-count="500">0</span><span class="stat__label">DSA Solved</span></div>
+            <div class="stat"><span class="stat__num" data-count="1500">0</span><span class="stat__label">CodeChef Rating</span></div>
+            <div class="stat"><span class="stat__num" data-count="10">0</span><span class="stat__label">Hackathons</span></div>
+            <div class="stat"><span class="stat__num" data-count="7">0</span><span class="stat__label">Microservices</span></div>
+          </div>
+          <div class="pilot-card__links">
+            <a href="https://www.linkedin.com/in/mullangirovan/" target="_blank" rel="noopener" class="link">LinkedIn ↗</a>
+            <a href="https://github.com/MULLANGIROVAN" target="_blank" rel="noopener" class="link">GitHub ↗</a>
+            <a href="https://leetcode.com/u/rovan_rex/" target="_blank" rel="noopener" class="link">LeetCode ↗</a>
+            <a href="Rovan_Resume.pdf" download class="link link--live">⬇ Resume</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ SKILLS ═══════════ -->
+    <section class="section skills" id="skills">
+      <div class="section__head">
+        <span class="section__tag">02 // WEAPONS BAY</span>
+        <h2 class="section__title">Weapons Loadout</h2>
+      </div>
+      <div class="skills__grid">
+        <div class="skill-card reveal">
+          <h3><span class="skill-card__code">WPN.A</span>Languages</h3>
+          <ul class="chips"><li>Java</li><li>Python</li><li>C++</li><li>C</li><li>JavaScript</li><li>TypeScript</li><li>SQL</li></ul>
+        </div>
+        <div class="skill-card reveal">
+          <h3><span class="skill-card__code">WPN.B</span>Backend</h3>
+          <ul class="chips"><li>Spring Boot</li><li>Hibernate</li><li>Node.js</li><li>Express.js</li><li>FastAPI</li><li>REST APIs</li><li>JWT</li><li>Microservices</li></ul>
+        </div>
+        <div class="skill-card reveal">
+          <h3><span class="skill-card__code">WPN.C</span>Frontend</h3>
+          <ul class="chips"><li>React.js</li><li>TypeScript</li><li>JavaScript</li><li>HTML5</li><li>CSS3</li><li>Bootstrap</li></ul>
+        </div>
+        <div class="skill-card reveal">
+          <h3><span class="skill-card__code">WPN.D</span>AI &amp; GenAI</h3>
+          <ul class="chips"><li>Spring AI</li><li>LangChain</li><li>OpenAI APIs</li><li>RAG</li><li>Agentic Workflows</li><li>Tool Calling</li><li>Embeddings</li><li>Prompt Engineering</li><li>Vector Search (pgvector)</li></ul>
+        </div>
+        <div class="skill-card reveal">
+          <h3><span class="skill-card__code">WPN.E</span>Distributed Systems</h3>
+          <ul class="chips"><li>Apache Kafka</li><li>Redis</li><li>Load Balancing</li><li>Caching</li><li>Rate Limiting</li><li>Event-Driven Architecture</li></ul>
+        </div>
+        <div class="skill-card reveal">
+          <h3><span class="skill-card__code">WPN.F</span>Databases &amp; DevOps</h3>
+          <ul class="chips"><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>Docker</li><li>AWS</li><li>GitHub Actions</li><li>CI/CD</li><li>Maven</li><li>Nginx</li><li>Linux</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ PROJECTS ═══════════ -->
+    <section class="section projects" id="projects">
+      <div class="section__head">
+        <span class="section__tag">03 // FLIGHT MISSIONS</span>
+        <h2 class="section__title">Selected Missions</h2>
+      </div>
+      <div class="projects__list">
+
+        <article class="mission reveal">
+          <div class="mission__index">MSN-01</div>
+          <div class="mission__body">
+            <h3>DocuRAG — Multi-Tenant AI Knowledge Assistant <span class="mission__status mission__status--live">IN PRODUCTION</span></h3>
+            <p class="mission__stack">Java · Spring Boot · Spring AI · PostgreSQL (pgvector) · Kafka · Redis · Docker</p>
+            <ul class="mission__points">
+              <li>RAG platform using Spring AI + pgvector that answers questions over uploaded docs with source citations.</li>
+              <li>Async ingestion pipeline on Kafka — parsing, chunking, embedding with idempotent consumers, retries and a dead-letter topic.</li>
+              <li>Tenant isolation via JWT claims + metadata-filtered vector search; per-user rate limiting with Redis.</li>
+              <li>Redis semantic caching cuts redundant LLM calls; SSE streams responses to clients.</li>
+            </ul>
+            <div class="mission__links">
+              <a href="https://github.com/MULLANGIROVAN" target="_blank" rel="noopener" class="link">GitHub ↗</a>
+              <a href="#" class="link link--dim">Live Demo ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="mission reveal">
+          <div class="mission__index">MSN-02</div>
+          <div class="mission__body">
+            <h3>E-Commerce Microservices Platform <span class="mission__status">SCALABLE</span></h3>
+            <p class="mission__stack">Java · Spring Boot · Kafka · Redis · PostgreSQL · Docker</p>
+            <ul class="mission__points">
+              <li>Decomposed backend into 7 independently deployable services: users, products, orders, payments, inventory, notifications, API gateway.</li>
+              <li>Async order processing via Kafka decouples inventory &amp; notifications from checkout; idempotent consumers prevent duplicate updates.</li>
+              <li>Centralized auth + RBAC with Spring Security &amp; JWT.</li>
+              <li>Redis caching, indexing, pagination &amp; pool tuning — load-tested at 1K+ req/min, p95 latency under 300&nbsp;ms.</li>
+            </ul>
+            <div class="mission__links">
+              <a href="https://github.com/MULLANGIROVAN" target="_blank" rel="noopener" class="link">GitHub ↗</a>
+              <a href="#" class="link link--dim">Demo ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="mission reveal">
+          <div class="mission__index">MSN-03</div>
+          <div class="mission__body">
+            <h3>URL Shortener <span class="mission__status">DEPLOYED</span></h3>
+            <p class="mission__stack">React · Spring Boot · MySQL · JWT · Vercel · Render</p>
+            <ul class="mission__points">
+              <li>Full-stack URL shortening app with secure JWT-based authentication and authorization.</li>
+              <li>Unique short-code generation, custom aliases, URL redirection and click tracking via Spring Boot REST APIs.</li>
+              <li>MySQL schema for URL storage, user management and optimized lookup.</li>
+              <li>CORS + env config; frontend on Vercel, backend on Render; APIs tested in Postman and integrated with React.</li>
+            </ul>
+            <div class="mission__links">
+              <a href="https://github.com/MULLANGIROVAN" target="_blank" rel="noopener" class="link">GitHub ↗</a>
+              <a href="https://urlshortner-frontend-nu.vercel.app/" target="_blank" rel="noopener" class="link link--live">Live ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ═══════════ EXPERIENCE ═══════════ -->
+    <section class="section experience" id="experience">
+      <div class="section__head">
+        <span class="section__tag">04 // FLIGHT LOG</span>
+        <h2 class="section__title">Experience</h2>
+      </div>
+      <div class="logbook reveal">
+        <div class="logbook__entry">
+          <div class="logbook__date">SEP 2026 — PRESENT</div>
+          <div class="logbook__content">
+            <h3>FASP-QAT <span class="logbook__role">— Open Source Contributor</span></h3>
+            <ul>
+              <li>Fixed inconsistent Jira Service Desk API response types and error handling in an open-source Java/Spring application.</li>
+              <li>Improved API type safety by replacing raw <code>ResponseEntity</code> returns with parameterized <code>ResponseEntity&lt;String&gt;</code>.</li>
+              <li>Added Javadocs and improved <code>RestClientException</code> handling; submitted PR #22 (Issue #20), validated with 7 passing tests.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ ACHIEVEMENTS ═══════════ -->
+    <section class="section achievements" id="achievements">
+      <div class="section__head">
+        <span class="section__tag">05 // SERVICE RECORD</span>
+        <h2 class="section__title">Badges &amp; Honors</h2>
+      </div>
+      <div class="badges">
+        <div class="badge reveal">
+          <span class="badge__icon">⬢</span>
+          <div><strong>500+ DSA Problems</strong><span>250+ Medium · LeetCode</span>
+            <a class="badge__link" href="https://leetcode.com/u/rovan_rex/" target="_blank" rel="noopener">LeetCode Profile ↗</a>
+          </div>
+        </div>
+        <div class="badge reveal">
+          <span class="badge__icon">⬢</span>
+          <div><strong>1500+ DSA Rating</strong><span>CodeChef</span>
+            <a class="badge__link" href="https://www.codechef.com/users/rovan_mullangi?rating=dsa-monday" target="_blank" rel="noopener">CodeChef Profile ↗</a>
+          </div>
+        </div>
+        <div class="badge reveal">
+          <span class="badge__icon">⬢</span>
+          <div><strong>HackerRank Certified</strong><span>Software Engineer</span>
+            <a class="badge__link" href="https://www.hackerrank.com/certificates/055e6780e41a" target="_blank" rel="noopener">View Certificate ↗</a>
+          </div>
+        </div>
+        <div class="badge reveal">
+          <span class="badge__icon">⬢</span>
+          <div><strong>10+ Hackathons</strong><span>Team Collaborations</span>
+            <a class="badge__link" href="https://drive.google.com/drive/folders/11k_aMli7BQLsYVgYcZe1cO17iwpc36hc?usp=sharing" target="_blank" rel="noopener">Certificates Folder ↗</a>
+          </div>
+        </div>
+      </div>
+      <div class="education reveal">
+        <h3>EDUCATION</h3>
+        <p><strong>IIITDM Kurnool</strong> — B.Tech, Computer Science &amp; Engineering · 2023 — 2027 (Expected)</p>
+      </div>
+    </section>
+
+    <!-- ═══════════ CONTACT ═══════════ -->
+    <section class="section contact" id="contact">
+      <div class="section__head">
+        <span class="section__tag">06 // OPEN CHANNEL</span>
+        <h2 class="section__title">Get in Touch</h2>
+      </div>
+      <form class="contact__form reveal" id="contactForm">
+        <div class="field">
+          <label for="cfName">Callsign</label>
+          <input id="cfName" name="name" type="text" placeholder="Your name" required />
+        </div>
+        <div class="field">
+          <label for="cfMail">Frequency</label>
+          <input id="cfMail" name="email" type="email" placeholder="you@example.com" required />
+        </div>
+        <div class="field field--full">
+          <label for="cfMsg">Transmission</label>
+          <textarea id="cfMsg" name="message" rows="5" placeholder="Your message…" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--wide">Transmit ✈</button>
+        <p class="contact__status" id="contactStatus"></p>
+      </form>
+      <div class="contact__links reveal">
+        <a href="mailto:5397rovan2k15@gmail.com" class="link">✉ 5397rovan2k15@gmail.com</a>
+        <a href="tel:+917013395550" class="link">☎ +91 70133 95550</a>
+        <a href="Rovan_Resume.pdf" download class="link">⬇ Download Resume (PDF)</a>
+        <span class="link link--dim">📍 Eluru, Andhra Pradesh, India</span>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 MULLANGI ROVAN · AI.FSE.01 — Cleared for landing.</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
